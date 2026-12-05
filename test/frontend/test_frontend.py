@@ -29,6 +29,15 @@ class Tests(saliweb.test.TestCase):
         self.assertIn(b'To generate scores for large numbers of complexes',
                       rv.data)
 
+    def test_download(self):
+        """Test download page"""
+        c = ligscore.app.test_client()
+        rv = c.get('/download')
+        self.assertIn(b'https://integrativemodeling.org/download.html',
+                      rv.data)
+        self.assertIn(b'blob/main/colab/ligscore.ipynb">Google Colab</a>',
+                      rv.data)
+
     def test_links(self):
         """Test links page"""
         c = ligscore.app.test_client()
