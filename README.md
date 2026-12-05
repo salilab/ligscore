@@ -1,4 +1,4 @@
-[![Build Status](https://github.com/salilab/ligscore/workflows/build/badge.svg?branch=main)](https://github.com/salilab/ligscore/actions?query=workflow%3Abuild)
+[![Build Status](https://github.com/salilab/ligscore/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/salilab/ligscore/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/salilab/ligscore/branch/main/graph/badge.svg)](https://codecov.io/gh/salilab/ligscore)
 
 This is the source code for [Pose & Rank](https://salilab.org/ligscore/), a web
